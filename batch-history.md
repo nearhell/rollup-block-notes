@@ -4,3 +4,4 @@
 - [2026-11-19 19:10 UTC] Verified Batch #476995 | State: Finalized
 - [2026-11-22 18:05 UTC] Verified Batch #461105 | State: Finalized
 - [2026-11-26 19:49 UTC] Verified Batch #450842 | State: Finalized
+- [2026-11-30 23:41 UTC] Verified Batch #481417 | State: Finalized
